@@ -1,4 +1,10 @@
-**Licence **: Licence Apache étant donnée que IteliJ est déjà sous cette licence. 
+**Compte-rendu par Julien Morese**
+
+**Absent :  Aucun absent**
+
+----------------------------------------------------------------
+
+**Licence **: Licence Apache étant donnée que LibGDX est déjà sous cette licence. 
 
 **Consigne **:  Il faut concevoir des programme tel qu'il soit rapidement testable. Il faut donc aller prévoir des process pour pouvoir tester nos programme. La grande partie des tâches doit être testable. 
 
@@ -10,7 +16,7 @@
 
 **Alek**, pareil de son côté. Il  a fait la classe pour la gestion des ecran (pas encore testée). Alek a commencé à se renseigner sur BoxtheDay. 
 
-Moi de même, apprentissage LibGDX. 
+Moi de même (Julien), apprentissage LibGDX. 
 
 L'objectif est d'en apprendre le max pour une fois qu'une base est acquéri, mettre en commun les connaissances pour pouvoir se lancer. 
 
