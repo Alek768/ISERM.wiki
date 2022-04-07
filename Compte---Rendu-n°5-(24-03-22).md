@@ -1,7 +1,7 @@
-**Jeremy ** a conitué de s'occuper de la base de donnée. Il a effectué les taches suivante:
- -Afficher les informations du joueur sur le hud grâce à la BD.*
+**Jeremy ** a continué de s'occuper de la base de donnée. Il a effectué les taches suivante:
+ - Afficher les informations du joueur sur le hud grâce à la BD.*
  - Rendu le hud dynamique, 
- -Est en train de créer un serveur pour avoir un accés commun à la BD
+ - Est en train de créer un serveur pour avoir un accés commun à la BD
 
 **Thomas** a continué à texturiser :
  -Texturisations sur Paint des fenêtres de dialogues
