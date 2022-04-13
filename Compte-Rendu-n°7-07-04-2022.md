@@ -7,3 +7,4 @@ Jérémy : Ajout des éléments de connexion du joueur grâce aux identifiants
 Essaie de mettre en place un serveur
 Réaliser les contraintes liées aux RGPD, RSSI...
 
+Léo Paul : Réglage des problèmes de caméra, ajout de la map monde.
